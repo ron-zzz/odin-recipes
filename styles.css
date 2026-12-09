@@ -1,0 +1,29 @@
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+.title-card {
+    margin: 10px auto;
+    background-color: lightblue;
+    width: 700px;
+    padding: 20px 30px;
+}
+
+.home-title {
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 5px 20px;
+}
+
+.home-list {
+    margin-top: 30px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 5px 20px;
+}
